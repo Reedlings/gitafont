@@ -6,6 +6,7 @@ Expect it removed.
 <img src="read-img/Josie.png" alt="[Josie was here]" width="50">
 
 `hello, world!`
-```text
-hello again!
+```python
+hello guyus!
+print("hi")
 ```
