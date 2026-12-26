@@ -37,10 +37,10 @@ https://docs.github.com
 | Bold | `**text**` |
 
 <details>
-<summary>Click to expand</summary>
-Hidden details go here.
+<summary>Click to show!</summary>
+*Hidden things*
 </details>
 
-[![Totally legit project demo](https://img.youtube.com/vi/dQw4w9WgXcQ/0.jpg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[![Totally legit video](https://img.youtube.com/vi/dQw4w9WgXcQ/0.jpg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
-[Click here for the secret demo](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[Click here for spongecake recipe](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
