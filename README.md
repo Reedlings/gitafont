@@ -32,9 +32,10 @@ https://docs.github.com
 
 ---
 
-| Feature | Syntax |
+| List | Second |
 | --- | --- |
-| Bold | `**text**` |
+| `Rick Astley` | is coming |
+| Never gonna | give you up |
 
 <details>
 <summary>Click to show!</summary>
